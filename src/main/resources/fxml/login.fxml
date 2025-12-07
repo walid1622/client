@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+<VBox spacing="8" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="client.ui.LoginController" alignment="CENTER" prefWidth="400" prefHeight="200">
+    <Label text="SyncCenter Contest - Connexion" />
+    <TextField fx:id="tfName" promptText="Nom du centre (ex: CentreA)" />
+    <TextField fx:id="tfHost" promptText="Host RMI/UDP (ex: localhost)" />
+    <TextField fx:id="tfOffset" promptText="Offset UTC (ex: 1 pour UTC+1)" />
+    <Button text="Se connecter" onAction="#onConnect" />
+    <Label fx:id="lblStatus" textFill="red" />
+</VBox>
